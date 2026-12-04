@@ -6,28 +6,28 @@ cask "chainctl" do
   binary "chainctl_#{os}_#{arch}", target: "chainctl"
   binary "chainctl_#{os}_#{arch}", target: "docker-credential-cgr"
 
-  version "0.2.421"
+  version "0.2.422"
 
   on_macos do
     on_arm do
-      sha256 "d94a38a00f5c4c286734034e55b3f92e1b4a58ab6a1ae27770893b30a52d0b10"
+      sha256 "0c596873503bb30e9688646174da58ccb601e7648e124fa9b74c6bcfabdf8d5a"
       url "https://dl.enforce.dev/chainctl/#{version}/chainctl_darwin_arm64"
       binary "chainctl_darwin_arm64", target: "chainctl_darwin_arm64"
     end
     on_intel do
-      sha256 "4272fc1bc6623e8631c9b0e97dd3e8ae26498c15184a41c706792a0fd5473289"
+      sha256 "7aa79320042202210087c4692b49189a2adf9a19fddc02e829618b09dfc27d48"
       url "https://dl.enforce.dev/chainctl/#{version}/chainctl_darwin_x86_64"
       binary "chainctl_darwin_x86_64", target: "chainctl_darwin_x86_64"
     end
   end
   on_linux do
     on_arm do
-      sha256 "61477a0290110f99fb43a91034ab780e8a0cc22ba755542ddf610da2752543fb"
+      sha256 "a12ad5d9a70dd660979caa2f117f92c36929373c86849c4f3a48540c63a670ad"
       url "https://dl.enforce.dev/chainctl/#{version}/chainctl_linux_arm64"
       binary "chainctl_linux_arm64", target: "chainctl_linux_arm64"
     end
     on_intel do
-      sha256 "b93a4a68d520c246c201daf06010ea215f88d463845063875c2b9cc977304fc4"
+      sha256 "2350dab82e9a51f2bce2a82c9502333bfaa1eb982e34ea66581fba752bd6bcd1"
       url "https://dl.enforce.dev/chainctl/#{version}/chainctl_linux_x86_64"
       binary "chainctl_linux_x86_64", target: "chainctl_linux_x86_64"
     end
